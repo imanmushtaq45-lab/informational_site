@@ -1,0 +1,109 @@
+/* ===== Global Styling ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8FAFC;
+    line-height: 1.6;
+}
+
+/* ===== Header Styling ===== */
+header {
+    background-color: #636304; /* maroon */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* ===== Navigation Bar Styling ===== */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+nav a:hover {
+    background-color:#9b0624; /* lighter maroon */
+    text-decoration: underline;
+}
+
+/* Active Link Style */
+nav a.active {
+    background-color: #B22222;
+    text-decoration: underline;
+}
+
+/* ===== Section Styling ===== */
+section {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin: 25px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+}
+
+/* Typography */
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1F2937;
+}
+
+p {
+    font-size: 16px;
+    color: #374151;
+    line-height: 1.7;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+    background-color: #636304; 
+     /* grey */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Footer navigation links (grey footer, white text) */
+footer nav a {
+    color: white;
+    margin: 0 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+.highlight{
+    background-color: #c7d1df;
+    text-align: center;
+    padding: 30px;
+    border:3px rgb(235, 227, 221);
+}
+
+
+.about-image {
+    max-width: 100%;
+    width: 300px;        /* your selected width */
+    border: 4px solid maroon;
+    border-radius: 8px;
+    display: block;
+    margin: 20px auto;
+}
